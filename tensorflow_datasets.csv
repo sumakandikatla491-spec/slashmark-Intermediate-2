@@ -1,0 +1,5 @@
+Dataset	Size	Labels / Annotations	Best Use Case
+IDRiD	~500 images	DR/DME grading, segmentation masks	Training classification & segmentation
+EyePACS	~35,000 images	DR severity (0–4 rating)	Training deep learning classifiers
+mBRSET	5,164 images	DR grading + rich metadata	Portable screening & metadata-driven models
+OCT-A	268 images	OCT-A images with annotation	Advanced research in OCT imaging
